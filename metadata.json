@@ -1,0 +1,6 @@
+{
+  "name": "Buddy Buy",
+  "description": "Your friendly neighborhood online market representing fresh groceries, stylish footwear, secure checkout systems, and live delivery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
